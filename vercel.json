@@ -1,7 +1,7 @@
 {
-  "buildCommand": "cd artifacts/pettrack && npm run build",
+  "buildCommand": "pnpm --filter @workspace/pettrack run build",
   "outputDirectory": "artifacts/pettrack/dist/public",
-  "installCommand": "npm install -g pnpm && pnpm install",
+  "installCommand": "npm install -g pnpm@10 && pnpm install --frozen-lockfile",
   "framework": null,
   "rewrites": [
     {
