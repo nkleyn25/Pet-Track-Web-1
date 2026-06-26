@@ -106,9 +106,9 @@ export default function Hero() {
             <div className="relative">
               <div className="absolute -inset-4 bg-gradient-to-r from-orange-400/30 to-teal-400/30 rounded-3xl blur-2xl" />
               <img
-                src="/images/app-mockup.jpg"
+                src="/images/app-mockup.png"
                 alt="App PetTrack - GPS en tiempo real"
-                className="relative w-72 xl:w-80 drop-shadow-2xl animate-float rounded-3xl"
+                className="relative w-72 xl:w-80 drop-shadow-2xl animate-float"
               />
               <div className="absolute -top-3 -right-3 bg-green-500 text-white text-xs font-bold rounded-full px-3 py-1.5 shadow-lg">
                 GPS Live

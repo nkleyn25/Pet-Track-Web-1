@@ -75,7 +75,7 @@ const legalContent: Record<NonNullable<LegalSection>, {
       },
       {
         subtitle: '5. Retención de Datos',
-        text: 'Conservamos la información personal mientras la cuenta esté activa o según sea necesario para cumplir con obligaciones legales. Los usuarios pueden solicitar la eliminación de sus datos contactando a privacidad@pettrack.ec.',
+        text: 'Conservamos la información personal mientras la cuenta esté activa o según sea necesario para cumplir con obligaciones legales. Los usuarios pueden solicitar la eliminación de sus datos contactando a pettrack.mascotas@gmail.com.',
       },
       {
         subtitle: '6. Derechos del Usuario',
@@ -125,7 +125,7 @@ const legalContent: Record<NonNullable<LegalSection>, {
       },
       {
         subtitle: '3. Responsable del Tratamiento',
-        text: 'PetTrack S.A.S., con domicilio en Quito, Ecuador, es responsable del tratamiento de los datos personales. Puede contactar a nuestro Oficial de Protección de Datos en dpo@pettrack.ec.',
+        text: 'PetTrack S.A.S., con domicilio en Quito, Ecuador, es responsable del tratamiento de los datos personales. Puede contactar a nuestro Oficial de Protección de Datos en pettrack.mascotas@gmail.com.',
       },
       {
         subtitle: '4. Medidas de Seguridad',
@@ -137,7 +137,7 @@ const legalContent: Record<NonNullable<LegalSection>, {
       },
       {
         subtitle: '6. Ejercicio de Derechos',
-        text: 'Para ejercer sus derechos ARCO (Acceso, Rectificación, Cancelación y Oposición), envíe una solicitud a dpo@pettrack.ec con copia de su documento de identidad. Responderemos dentro de los 20 días hábiles siguientes.',
+        text: 'Para ejercer sus derechos ARCO (Acceso, Rectificación, Cancelación y Oposición), envíe una solicitud a pettrack.mascotas@gmail.com con copia de su documento de identidad. Responderemos dentro de los 20 días hábiles siguientes.',
       },
       {
         subtitle: '7. Violaciones de Datos',

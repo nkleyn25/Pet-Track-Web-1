@@ -197,7 +197,7 @@ export default function Zonas() {
             <p className="text-gray-400 text-sm">
               🚀 <strong className="text-white">Próximamente</strong> expandiremos a Valle de los Chillos, Cumbayá y Sangolquí.
               ¿Quieres que lleguemos a tu zona?{' '}
-              <a href="mailto:hola@pettrack.ec" className="text-[#F97316] hover:underline font-semibold">
+              <a href="mailto:pettrack.mascotas@gmail.com" className="text-[#F97316] hover:underline font-semibold">
                 Escríbenos
               </a>
             </p>
