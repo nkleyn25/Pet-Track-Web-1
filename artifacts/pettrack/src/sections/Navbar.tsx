@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react';
 import { Menu, X, PawPrint } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
+const APP_URL = 'https://github.com/nkleyn25/App-PetTrack/releases/tag/PetTrack';
+
 const navLinks = [
   { label: 'Inicio', href: '#inicio' },
   { label: 'Servicios', href: '#servicios' },
@@ -24,7 +26,7 @@ export default function Navbar() {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-white/90 backdrop-blur-lg shadow-soft border-b border-orange-100/50'
+          ? 'bg-white/95 backdrop-blur-lg shadow-soft border-b border-orange-100/50'
           : 'bg-transparent'
       }`}
     >
@@ -61,10 +63,13 @@ export default function Navbar() {
 
           <div className="flex items-center gap-3">
             <Button
+              asChild
               className="hidden sm:flex bg-gradient-primary hover:opacity-90 text-white font-semibold px-6 shadow-lg shadow-orange-200/50 transition-all duration-300 hover:shadow-xl hover:shadow-orange-200/60 hover:-translate-y-0.5"
             >
-              <PawPrint className="w-4 h-4 mr-2" />
-              Descargar App
+              <a href={APP_URL} target="_blank" rel="noopener noreferrer">
+                <PawPrint className="w-4 h-4 mr-2" />
+                Descargar App
+              </a>
             </Button>
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
@@ -91,9 +96,11 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
-            <Button className="w-full mt-3 bg-gradient-primary hover:opacity-90 text-white font-semibold">
-              <PawPrint className="w-4 h-4 mr-2" />
-              Descargar App
+            <Button asChild className="w-full mt-3 bg-gradient-primary hover:opacity-90 text-white font-semibold">
+              <a href={APP_URL} target="_blank" rel="noopener noreferrer">
+                <PawPrint className="w-4 h-4 mr-2" />
+                Descargar App
+              </a>
             </Button>
           </div>
         </div>
